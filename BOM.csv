@@ -1,0 +1,14 @@
+﻿Part Name,STEP File,Quantity,Key Dimensions (mm),Unit,Recommended Material,Est. Unit Price (EGP)
+Washer L,1. Washer L.STEP,7,ID 3.00 x OD 6.00 x 1.30,pcs,Brass or 304 Stainless Steel,1
+Washer X,2. Washer X.STEP,4,ID 3.00 x OD 6.60 x 2.75,pcs,Brass or 304 Stainless Steel,2
+Support,3. Support.STEP,2,14.00 x 8.00 x 12.50,pcs,304 Stainless Steel,45
+Rivet,4. Rivet.STEP,4,"Shaft Ø3.00, Head Ø5.40 x L 16.80",pcs,304 Stainless Steel,5
+Led Flashlight,5. Led Flashlight.STEP,1,8.69 x 37.78 x 9.90,pcs,ABS / Aluminum housing + mini LED module,85
+Sawn Blade,6. Sawn Blade.STEP,1,47.16 x 9.50 x 1.50,pcs,420 / 440C Stainless Steel,75
+Blade,7. Blade.STEP,1,49.65 x 9.50 x 1.50,pcs,420 / 440C Stainless Steel,80
+Uncoiler,8. Uncoiler.STEP,1,38.61 x 9.50 x 1.50,pcs,420 Stainless Steel,55
+Screwdriver,9. Screwdriver.STEP,1,41.75 x 9.50 x 3.20,pcs,420 / Cr-V Tool Steel,65
+Right Arm,10. Right Arm.STEP,1,68.19 x 13.75 x 14.00,pcs,304 Stainless Steel (or 6061 Aluminum),140
+Left Arm,11. Left Arm.STEP,1,68.19 x 13.79 x 14.25,pcs,304 Stainless Steel (or 6061 Aluminum),140
+Right Plier,12. Right Plier.STEP,1,47.33 x 14.50 x 5.00,pcs,420 / Cr-V Tool Steel,160
+Left Plier,13. Left Plier.STEP,1,47.33 x 14.50 x 5.00,pcs,420 / Cr-V Tool Steel,160
