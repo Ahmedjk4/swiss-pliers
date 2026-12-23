@@ -30,3 +30,5 @@ Based on the 13 unique parts in the assembly, the tool includes:
 - CAD design. Unprinted. Physical fit and operation untested.
 
 ### Built for Hack Club Embassy YSWS
+
+Disclosure: This readme me was drafted by Chatgpt but I edited it myself and wrote new things by myself.
